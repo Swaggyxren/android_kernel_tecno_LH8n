@@ -1,2 +1,5 @@
 # Soft dependencies extracted from modules themselves.
-softdep mali_kbase_mt6833 pre: memory_group_manager
+softdep mt6991_dcm pre:mtk_dcm.ko
+softdep mtk_afe_external post: mediatek-drm
+softdep mtk_sec_heap pre: apusys
+softdep mt6899_dcm pre:mtk_dcm.ko
