@@ -29,7 +29,6 @@ mii.ko
 usbnet.ko
 asix.ko
 ax88179_178a.ko
-musb_boost.ko
 mtk_bp_thl.ko
 mtk_md_power_throttling.ko
 mtk_cpu_power_throttling.ko
@@ -90,7 +89,6 @@ mtk_perf_common.ko
 load_track.ko
 uload_ind.ko
 mtk_fpsgo.ko
-fpsgo.ko
 cache-parity.ko
 mtk_disp_sec.ko
 camera_dpe_isp60.ko

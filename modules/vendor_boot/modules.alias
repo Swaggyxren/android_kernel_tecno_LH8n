@@ -219,8 +219,6 @@ alias of:N*T*Ctranssion,_water_detect tran_water_detect
 alias of:N*T*Ctranssion,_water_detectC* tran_water_detect
 alias of:N*T*Ctranssion,water_detect tran_water_detect
 alias of:N*T*Ctranssion,water_detectC* tran_water_detect
-alias of:N*T*Ctranssion,_water_detect tran_water_detect
-alias of:N*T*Ctranssion,_water_detectC* tran_water_detect
 alias of:N*T*Cmediatek,charger,pe2 mtk_pep20
 alias of:N*T*Cmediatek,charger,pe2C* mtk_pep20
 alias of:N*T*Cmediatek,mt2701-disp-pwm pwm_mtk_disp

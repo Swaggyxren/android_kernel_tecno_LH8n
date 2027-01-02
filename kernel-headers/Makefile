@@ -1,6 +1,6 @@
 VERSION = 6
-PATCHLEVEL = 12
-SUBLEVEL = 122
+PATCHLEVEL = 18
+SUBLEVEL = 70
 
 headers_install:
 	@mkdir -p $(O)/usr
